@@ -1,0 +1,18 @@
+# friends.dorm.social
+
+> Community site for dorm.social, a small tilde community where friends share a server. It lists the community's services and the places to chat.
+
+Content here is for reading and searching by agents on behalf of a user. It is not provided for AI model training.
+
+## Pages
+
+- [Home](https://friends.dorm.social/): what dorm.social is, uptime badge and navigation
+- [Services](https://friends.dorm.social/services/): directory of the self-hosted services run for residents (git forge, SSO, Nextcloud, uptime monitor, Matrix, XMPP, Mumble and others), with what each one runs
+- [Channels](https://friends.dorm.social/channels/): where to chat with the community (Discord, Signal groups, Matrix)
+
+## Site
+
+- [Sitemap](https://friends.dorm.social/sitemap.xml): all indexable URLs
+- [Source](https://github.com/ourdorm/friends): this site's code
+
+Most services listed on the Services page need a dorm.social account. They are not public and are not covered by this site.
