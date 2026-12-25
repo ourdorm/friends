@@ -31,7 +31,7 @@ export class ServicesComponent {
     {
       label: 'auth.dorm.social',
       url: 'https://auth.dorm.social/',
-      note: 'voidauth for SSO',
+      note: 'voidauth for dormauth',
       host: 'jasper',
       status: 'active',
     },
@@ -59,7 +59,7 @@ export class ServicesComponent {
     {
       label: 'ask.dorm.social',
       url: 'https://ask.dorm.social',
-      note: 'askjs instance',
+      note: 'ask-kt instance',
       host: 'jasper',
       status: 'active',
     },
@@ -87,7 +87,7 @@ export class ServicesComponent {
     {
       label: 'matrix.dorm.social',
       url: '',
-      note: 'tuwunel',
+      note: 'continuwuity',
       host: 'basalt',
       status: 'active',
     },
